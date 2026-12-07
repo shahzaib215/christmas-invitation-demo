@@ -264,7 +264,7 @@ var FONTS = {
   festive:{title:"Outfit",    body:"Inter"}
 };
 var SAMPLE = {
-  title:"The Miller Family\nChristmas Party",
+  title:"The Miller Family Christmas Party",
   host:"Sarah & James Miller",
   date:"Saturday, December 19, 2026",
   time:"6:00 PM – 9:00 PM",
@@ -405,7 +405,7 @@ function drawInvite(ctx, W, H, design, font, f, photo){
   } else if(design==="kraft"){
     ctx.fillStyle="#C9A876"; ctx.fillRect(0,0,W,H);
     ctx.strokeStyle="#8A6D3B"; ctx.lineWidth=W*0.005; ctx.strokeRect(m*0.55, H*0.018, W-m*1.1, H-H*0.036);
-    ctx.fillStyle="#FBF6EB"; rr(ctx, m*0.9, H*0.045, W-m*1.8, H-H*0.09, W*0.03); ctx.fill();
+    ctx.fillStyle="#FBF6EB"; rr(ctx, m*0.9, H*0.045, W-m*1.8, H-H*0.07, W*0.03); ctx.fill();
     pal = {ink:"#4A3421", sub:"#7A5B38", title:"#7A1E24", rsvp:"#F3EAD3", rsvpInk:"#4A3421", photoBorder:"#B02A30", div:"#B02A30"};
     deco = function(){
       ctx.save(); ctx.translate(W*0.5, H*0.045); ctx.rotate(Math.PI/4);
